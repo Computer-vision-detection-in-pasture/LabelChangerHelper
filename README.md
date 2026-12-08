@@ -1,7 +1,5 @@
 # LabelChangerHelper
 
-# Descrição
-
 Este projeto tem o objetivo de facilitar a cópia de uma classificação similar mas para outra classe, pois no meu caso existiam classes que se referiam a proporção e tipo ao mesmo tempo. 
 
 Minhas classes definidas (inicialmente):
