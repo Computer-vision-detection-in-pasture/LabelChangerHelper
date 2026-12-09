@@ -8,7 +8,7 @@ Neste projeto existem métodos responsáveis por:
 - > Por exemplo: Ou seja, poderia existir um arbusto pequeno ou grande que tenha folhas largas ou estreitas.
 - Removedor de marcações diferentes de folhas largas de imagens com mais de uma marcação, pois a quantidade das outras classes acabavam sendo muito pequenas com relação ao restante. Sendo, assim apenas foi mantida a classificação de folhas largas.
 
-## Classes definidas (inicialmente):
+## Classes iniciais:
 <img width="809" height="379" alt="image" src="https://github.com/user-attachments/assets/a8383111-a81a-4f05-bde5-6bae0d8fd652" />
 
 <img width="482" height="294" alt="image" src="https://github.com/user-attachments/assets/9b56b9f1-82a9-4e48-9168-ba0f68dda524" />
