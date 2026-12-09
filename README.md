@@ -5,7 +5,7 @@ Este projeto tem o objetivo de facilitar a manipulação de imagens já previame
 Neste projeto existem métodos responsáveis por:
 
 - Criar uma cópia das classificações através da escolha ao abrir as imagens automaticamente. Pois no caso do projeto, existiam classes que se referiam a proporção e tipo ao mesmo tempo.
--  > [!TIP] > Por exemplo: Ou seja, poderia existir um arbusto pequeno ou grande que tenha folhas largas ou estreitas.
+- > Por exemplo: Ou seja, poderia existir um arbusto pequeno ou grande que tenha folhas largas ou estreitas.
 - (Posteriormente após análises de resultados) Removedor de marcações diferentes de folhas largas de imagens com mais de uma marcação, pois a quantidade das outras classes acabavam sendo muito pequenas com relação ao restante. Sendo, assim apenas foi mantida a classificação de folhas largas.
 
 ## Classes definidas (inicialmente):
@@ -15,18 +15,19 @@ Neste projeto existem métodos responsáveis por:
 
 > Fonte: do autor. Imagem obtida pelo [LAPIG](https://lapig.iesa.ufg.br/)
 
+## Classes finais
 
-
-
-> [!NOTE]
-> No fim as classes restantes foram: folhas largas, capim capeta e folhas estreitas
+No fim as classes restantes foram: 
+- Folhas largas.
+- Capim capeta.
+- Folhas estreitas.
 
 <img width="398" height="457" alt="image" src="https://github.com/user-attachments/assets/37655abd-94aa-4402-a7b4-ae2a9e75878e" />
 > Fonte: do autor.
 
 # Bibliotecas necessárias 
 
-- Python 3.8.0
+- Python 3.8.0.
 > [!WARNING]
 > **OBS:** Para conseguir fazer as manipulações com as imagens é necessário ter a base previamente baixada após realizar as classificações.
 
