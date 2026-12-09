@@ -6,7 +6,7 @@ Neste projeto existem métodos responsáveis por:
 
 - Criar uma cópia das classificações através da escolha ao abrir as imagens automaticamente. Pois no caso do projeto, existiam classes que se referiam a proporção e tipo ao mesmo tempo.
 - > Por exemplo: Ou seja, poderia existir um arbusto pequeno ou grande que tenha folhas largas ou estreitas.
-- (Posteriormente após análises de resultados) Removedor de marcações diferentes de folhas largas de imagens com mais de uma marcação, pois a quantidade das outras classes acabavam sendo muito pequenas com relação ao restante. Sendo, assim apenas foi mantida a classificação de folhas largas.
+- Removedor de marcações diferentes de folhas largas de imagens com mais de uma marcação, pois a quantidade das outras classes acabavam sendo muito pequenas com relação ao restante. Sendo, assim apenas foi mantida a classificação de folhas largas.
 
 ## Classes definidas (inicialmente):
 <img width="809" height="379" alt="image" src="https://github.com/user-attachments/assets/a8383111-a81a-4f05-bde5-6bae0d8fd652" />
@@ -23,15 +23,16 @@ No fim as classes restantes foram:
 - Folhas estreitas.
 
 <img width="398" height="457" alt="image" src="https://github.com/user-attachments/assets/37655abd-94aa-4402-a7b4-ae2a9e75878e" />
+
 > Fonte: do autor.
 
-# Bibliotecas necessárias 
+## Bibliotecas necessárias 
 
 - Python 3.8.0.
 > [!WARNING]
 > **OBS:** Para conseguir fazer as manipulações com as imagens é necessário ter a base previamente baixada após realizar as classificações.
 
-# Como executar
+## Como executar
 
 Escolher qual método deseja executar e ajustar o método **main()** do arquivo **main.py** através do comando no terminal:
 ```
