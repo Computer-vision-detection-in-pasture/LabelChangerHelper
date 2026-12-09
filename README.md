@@ -5,8 +5,7 @@ Este projeto tem o objetivo de facilitar a manipulação de imagens já previame
 Neste projeto existem métodos responsáveis por:
 
 - Criar uma cópia das classificações através da escolha ao abrir as imagens automaticamente. Pois no caso do projeto, existiam classes que se referiam a proporção e tipo ao mesmo tempo.
-- > [!TIP]
-> Por exemplo: Ou seja, poderia existir um arbusto pequeno ou grande que tenha folhas largas ou estreitas.
+-  > [!TIP] > Por exemplo: Ou seja, poderia existir um arbusto pequeno ou grande que tenha folhas largas ou estreitas.
 - (Posteriormente após análises de resultados) Removedor de marcações diferentes de folhas largas de imagens com mais de uma marcação, pois a quantidade das outras classes acabavam sendo muito pequenas com relação ao restante. Sendo, assim apenas foi mantida a classificação de folhas largas.
 
 ## Classes definidas (inicialmente):
