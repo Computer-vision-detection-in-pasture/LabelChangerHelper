@@ -13,7 +13,7 @@ Neste projeto existem métodos responsáveis por:
 
 <img width="482" height="294" alt="image" src="https://github.com/user-attachments/assets/9b56b9f1-82a9-4e48-9168-ba0f68dda524" />
 
-> Fonte: do autor. Imagem obtida pelo [LAPIG](https://lapig.iesa.ufg.br/)
+> Fonte: o autor. Imagem obtida pelo [LAPIG](https://lapig.iesa.ufg.br/)
 
 ## Classes finais
 
@@ -24,7 +24,7 @@ No fim as classes restantes foram:
 
 <img width="398" height="457" alt="image" src="https://github.com/user-attachments/assets/37655abd-94aa-4402-a7b4-ae2a9e75878e" />
 
-> Fonte: do autor.
+> Fonte: o autor.
 
 ## Bibliotecas necessárias 
 
