@@ -1,6 +1,7 @@
 # LabelChangerHelper
 
-Este projeto tem o objetivo de facilitar a cópia de uma classificação similar mas para outra classe, pois no meu caso existiam classes que se referiam a proporção e tipo ao mesmo tempo. 
+Este projeto tem o objetivo de facilitar a cópia de uma classificação porém marcando uma outra classe, pois no meu caso existiam classes que se referiam a proporção e tipo ao mesmo tempo. Nesse sentido, o presente projeto abre cada imagem e permite escolher qual das classes novas deve ter a marcação extra para os elementos.
+
 
 ## Minhas classes definidas (inicialmente):
 <img width="809" height="379" alt="image" src="https://github.com/user-attachments/assets/a8383111-a81a-4f05-bde5-6bae0d8fd652" />
@@ -15,7 +16,14 @@ Este projeto tem o objetivo de facilitar a cópia de uma classificação similar
 
 Neste projeto existem métodos responsáveis por:
 
-- R
+- Criar uma cópia das classificações através da escolha ao abrir as imagens automaticamente.
+- (Posteriormente após análises de resultados) Removedor de marcações diferentes de folhas largas de imagens com mais de uma marcação, pois a quantidade das outras classes acabavam sendo muito pequenas com relação ao restante.
+
+> [!NOTE]
+> No fim as classes restantes foram: folhas largas, capim capeta e folhas estreitas
+
+<img width="398" height="457" alt="image" src="https://github.com/user-attachments/assets/37655abd-94aa-4402-a7b4-ae2a9e75878e" />
+> Fonte: do autor.
 
 # Bibliotecas necessárias 
 
