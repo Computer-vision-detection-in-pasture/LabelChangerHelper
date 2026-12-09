@@ -1,6 +1,6 @@
 # LabelChangerHelper
 
-Este projeto tem o objetivo de facilitar a manipulação de imagens já previamente classificadas, com o objetivo de realizar melhorias nas bases de treino e validação do modelo de detecção de elementos ambientais em pastagens degradadas.
+Este projeto tem o objetivo de facilitar a manipulação de imagens já previamente classificadas, para realizar melhorias nas bases de treino e validação do modelo de detecção de elementos ambientais em pastagens degradadas.
 
 Neste projeto existem métodos responsáveis por:
 
