@@ -4,8 +4,8 @@ Este projeto tem o objetivo de facilitar a manipulação de imagens já previame
 
 Neste projeto existem métodos responsáveis por:
 
-- Criar uma cópia das classificações através da escolha ao abrir as imagens automaticamente. Pois no meu caso, existiam classes que se referiam a proporção e tipo ao mesmo tempo.
-- (Posteriormente após análises de resultados) Removedor de marcações diferentes de folhas largas de imagens com mais de uma marcação, pois a quantidade das outras classes acabavam sendo muito pequenas com relação ao restante.
+- Criar uma cópia das classificações através da escolha ao abrir as imagens automaticamente. Pois no caso do projeto, existiam classes que se referiam a proporção e tipo ao mesmo tempo.
+- (Posteriormente após análises de resultados) Removedor de marcações diferentes de folhas largas de imagens com mais de uma marcação, pois a quantidade das outras classes acabavam sendo muito pequenas com relação ao restante. Sendo, assim apenas foi mantida a classificação de folhas largas.
 
 ## Classes definidas (inicialmente):
 <img width="809" height="379" alt="image" src="https://github.com/user-attachments/assets/a8383111-a81a-4f05-bde5-6bae0d8fd652" />
